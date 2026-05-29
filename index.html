@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DEI Recruitment Agency | GreySource Consulting | Certified Diversity Recruiter</title>
+  <meta name="description" content="GreySource is a certified 55+ woman-owned DEI recruitment agency where age is an asset and diversity is more than a trend. We eliminate age bias to build multi-generational workforces.">
+  
+  <!-- Open Graph Meta Tags for Social Media Sharing -->
+  <meta property="og:title" content="DEI Recruitment Agency | GreySource Consulting">
+  <meta property="og:description" content="Certified DEI recruitment agency focusing on eliminating age bias and sourcing seasoned professionals for multi-generational teams.">
+  <meta property="og:image" content="assets/hero_collaboration.png">
+  <meta property="og:url" content="https://greysource.com">
+  <meta property="og:type" content="website">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header Section with Frosted Glass Navigation -->
+  <header class="header" id="main-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo-link" id="nav-logo">
+        <img src="assets/logo.png" alt="GreySource Logo" class="logo-img">
+      </a>
+      
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu" id="nav-links">
+          <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="job-seekers.html" class="nav-link">For Job Seekers</a></li>
+          <li class="nav-item"><a href="hiring-managers.html" class="nav-link">For Hiring Managers</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+          <li class="nav-item"><a href="contact.html" class="btn-nav-cta">(952) 222-4150</a></li>
+        </ul>
+      </nav>
+
+      <button class="mobile-toggle" id="menu-toggle" aria-expanded="false" aria-label="Toggle navigation menu">
+        <svg viewBox="0 0 24 24">
+          <path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section with Auto-Rotating Carousel Banner -->
+  <section class="hero-slider" id="home-hero">
+    <!-- Slide 1: Multi-generational collaboration -->
+    <div class="slide active" id="slide-1">
+      <div class="slide-bg" style="background-image: url('assets/hero_collaboration.png');"></div>
+      <div class="slide-overlay"></div>
+      <div class="container slide-content">
+        <span class="slide-tag">DEI Recruitment Agency</span>
+        <h1 class="slide-title">Where Age Is an Asset & DEI Is More Than a Trend<sup>™</sup></h1>
+        <p class="slide-desc">GreySource is changing the recruitment narrative. We eliminate age bias to unleash the massive performance of multi-generational teams.</p>
+        <div class="slide-actions">
+          <a href="#about-intro" class="btn btn-primary">Learn More</a>
+          <a href="job-seekers.html" class="btn btn-secondary" style="color:white; border-color:white;">Submit Resume</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 2: Confident senior executive -->
+    <div class="slide" id="slide-2">
+      <div class="slide-bg" style="background-image: url('assets/hero_senior_exec.png');"></div>
+      <div class="slide-overlay"></div>
+      <div class="container slide-content">
+        <span class="slide-tag">Experience Matters</span>
+        <h2 class="slide-title" style="font-size: 3.5rem; font-weight: 700; margin-bottom: 1.5rem;">Unlocking the Asset of Seasoned Professionals</h2>
+        <p class="slide-desc">By 2030, a quarter of the workforce will be 55 and older. We help progressive companies build a workplace of inclusion and wisdom.</p>
+        <div class="slide-actions">
+          <a href="hiring-managers.html" class="btn btn-primary">Hiring Managers</a>
+          <a href="contact.html" class="btn btn-secondary" style="color:white; border-color:white;">Get In Touch</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Carousel Controls -->
+    <button class="slider-arrow slider-arrow-prev" aria-label="Previous Slide">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+    </button>
+    <button class="slider-arrow slider-arrow-next" aria-label="Next Slide">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+    </button>
+    
+    <!-- Dot Indicators will be dynamically inserted here by JS -->
+    <div class="slider-nav" id="slider-dots"></div>
+  </section>
+
+  <!-- Core Intro Section -->
+  <section class="section" id="about-intro">
+    <div class="container">
+      <div class="grid-2">
+        <div class="reveal slide-left">
+          <span class="section-tag">About GreySource</span>
+          <h2 class="section-title">Eliminating Unconscious Age Bias in the Workforce</h2>
+          <p class="section-desc" style="margin-bottom: 1.5rem;">
+            Every professional brings something special to the table, regardless of age. For too long, the traditional workforce has overlooked the benefits of deep experience, instead letting age bias take root.
+          </p>
+          <p style="color: var(--text-muted); margin-bottom: 2rem;">
+            At GreySource, we're changing this narrative. We believe the future of business demands multi-generational teams that combine youthful innovation with seasoned wisdom. Our certified matchmakers are here to build those connections.
+          </p>
+          <a href="about.html" class="btn btn-primary">Our Full Story</a>
+        </div>
+        <div class="reveal slide-right split-image-wrap">
+          <img src="assets/hero_collaboration.png" alt="Multi-generational office team collaborating" class="image-zoom">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Target Audience Pathways Section -->
+  <section class="section alt-bg" id="services-pathways">
+    <div class="container">
+      <div class="section-header reveal fade-up">
+        <span class="section-tag">How We Serve You</span>
+        <h2 class="section-title">Specialized Recruitment Pathways</h2>
+        <p class="section-desc">Connecting seasoned career seekers with forward-thinking companies prioritizing true diversity, equity, and inclusion.</p>
+      </div>
+
+      <div class="grid-2">
+        <!-- Card 1: Job Seekers -->
+        <div class="card reveal fade-up stagger-1" id="path-job-seekers">
+          <div class="card-icon">
+            <!-- Fluid Search/User Icon -->
+            <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+              <circle cx="8.5" cy="7" r="4" />
+              <line x1="20" y1="8" x2="20" y2="14" />
+              <line x1="17" y1="11" x2="23" y2="11" />
+            </svg>
+          </div>
+          <h3 class="card-title">For Job Seekers</h3>
+          <p class="card-desc">Are you being told you might be "overqualified" for positions? Considering phased retirement or stepping back into the workforce? We find hiring teams that value your experience.</p>
+          <a href="job-seekers.html" class="card-link" id="link-seekers">
+            Find Your Next Act
+            <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke-linecap="round"/></svg>
+          </a>
+        </div>
+
+        <!-- Card 2: Hiring Managers -->
+        <div class="card reveal fade-up stagger-2" id="path-hiring-managers">
+          <div class="card-icon">
+            <!-- Fluid Building/Briefcase Icon -->
+            <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="7" width="20" height="14" rx="2" ry="2" />
+              <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+            </svg>
+          </div>
+          <h3 class="card-title">For Hiring Managers</h3>
+          <p class="card-desc">Ready to meet diversity-driven objectives and hire skilled professionals who hit the ground running? We source candidates with the work ethic and knowledge your business needs.</p>
+          <a href="hiring-managers.html" class="card-link" id="link-managers">
+            Build Multi-Gen Teams
+            <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke-linecap="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certified WOSB Section -->
+  <section class="section" id="wosb-cert">
+    <div class="container">
+      <div class="grid-2">
+        <div class="reveal slide-left split-image-wrap">
+          <img src="assets/hero_senior_exec.png" alt="Senior female leader executive" class="image-zoom">
+        </div>
+        <div class="reveal slide-right" style="padding-left: 1.5rem;">
+          <span class="section-tag">Certified Leadership</span>
+          <h2 class="section-title">Certified Woman-Owned Small Business</h2>
+          <p class="section-desc" style="margin-bottom: 1.5rem;">
+            As a 55+, woman-owned company, we don't just advocate for age-inclusion—we represent it. With over 30 years of combined experience in recruitment, we understand the benefits of multi-generational leadership.
+          </p>
+          <div style="background-color: var(--bg-secondary); border-left: 4px solid var(--accent); padding: 1.5rem; border-radius: var(--radius-sm); margin-bottom: 2rem;">
+            <p style="font-weight: 500; font-family: var(--font-header); color: var(--primary-dark); margin-bottom: 0.5rem;">Age Diversity = Organizational Strength</p>
+            <p style="font-size: 0.95rem; color: var(--text-muted);">True diversity includes age. Multi-generational environments spark innovation, transfer critical skills, and lead to superior business outcomes.</p>
+          </div>
+          <a href="about.html#dei-statement" class="btn btn-secondary">Read Our DEI Statement</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action Banner -->
+  <section class="section alt-bg" id="cta-contact">
+    <div class="container reveal fade-up">
+      <div style="background: linear-gradient(135deg, var(--primary), var(--primary-dark)); padding: 4.5rem; border-radius: var(--radius-lg); color: white; text-align: center; box-shadow: var(--shadow-lg);">
+        <span class="section-tag" style="color: var(--accent-light);">Start Reaching Higher</span>
+        <h2 style="font-size: 2.75rem; color: white; margin-bottom: 1.5rem;">Ready to Re-shape Your Career or Workforce?</h2>
+        <p style="color: var(--text-light-muted); max-width: 700px; margin: 0 auto 2.5rem auto; font-size: 1.15rem;">
+          Reach out to our certified diversity recruiters today. We're here to answer questions, guide your next steps, and build matching multi-generational solutions.
+        </p>
+        <div style="display: flex; justify-content: center; gap: 1.5rem; flex-wrap: wrap;">
+          <a href="tel:952-222-4150" class="btn btn-primary" style="background: var(--accent); color: white;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 0.5rem;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            (952) 222-4150
+          </a>
+          <a href="contact.html" class="btn btn-secondary" style="color: white; border-color: rgba(255, 255, 255, 0.4);">Contact Us Online</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="footer" id="main-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col-about">
+          <a href="index.html" class="logo-link" style="margin-bottom: 1.5rem; display: inline-flex;">
+            <img src="assets/logo.png" alt="GreySource Logo" class="logo-img logo-img-footer">
+          </a>
+          <p>We're flipping the script on traditional recruitment by putting DEI first and actively eliminating age bias.</p>
+          <div class="footer-socials">
+            <a href="https://www.linkedin.com/company/greysourcedeirecruiting/about/" class="social-btn" aria-label="LinkedIn" target="_blank">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="job-seekers.html">For Job Seekers</a></li>
+            <li><a href="hiring-managers.html">For Hiring Managers</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Resources</h3>
+          <ul class="footer-links">
+            <li><a href="about.html#dei-statement">DEI Statement</a></li>
+            <li><a href="about.html#values">Our Values</a></li>
+            <li><a href="about.html#faq-section">Age Inclusion FAQ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Contact Us</h3>
+          <ul class="footer-links" style="color: var(--text-light-muted);">
+            <li style="display: flex; gap: 0.5rem; align-items: center;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <a href="tel:952-222-4150" style="color: var(--text-light);">(952) 222-4150</a>
+            </li>
+            <li style="display: flex; gap: 0.5rem; align-items: center;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <a href="mailto:info@greysource.com" style="color: var(--text-light);">info@greysource.com</a>
+            </li>
+            <li style="font-size: 0.95rem; margin-top: 0.5rem;">Minneapolis-St. Paul Metro, MN</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 GreySource Consulting. All Rights Reserved.</p>
+        <p>Website Rebuilt with Fluid Animations & Modern Minimalist Design</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script -->
+  <script type="module" src="app.js"></script>
+</body>
+</html>

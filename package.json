@@ -1,0 +1,14 @@
+{
+  "name": "greysource-consulting",
+  "version": "1.0.0",
+  "description": "DEI Recruitment and Consulting website for GreySource",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.2.0"
+  }
+}
